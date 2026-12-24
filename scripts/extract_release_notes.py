@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2026 arboeh
 """Extract release notes for a given tag from CHANGELOG.md.
 
 Usage:

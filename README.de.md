@@ -1,13 +1,17 @@
-<img src="images/heading.svg" alt="huABus" height="40"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/heading-dark.svg">
+  <img alt="toABify" src="images/heading.svg" height="40">
+</picture>
 
 **[English](README.md) | Deutsch**
 
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-Integration-41BDF5?logo=home-assistant)](https://www.home-assistant.io/)
 [![Release](https://img.shields.io/github/v/release/arboeh/toABify?display_name=tag&label=Release)](https://github.com/arboeh/toABify/releases/latest)
 [![CI](https://github.com/arboeh/toABify/actions/workflows/ci.yml/badge.svg)](https://github.com/arboeh/toABify/actions)
+[![HACS](https://github.com/arboeh/toABify/actions/workflows/hacs.yml/badge.svg)](https://github.com/arboeh/toABify/actions/workflows/hacs.yml)
 [![Security](https://img.shields.io/badge/Security-Richtlinie-blue?logo=github)](https://github.com/arboeh/toABify/blob/main/SECURITY.md)
 [![letzter Commit](https://img.shields.io/github/last-commit/arboeh/toABify?label=letzter%20Commit)](https://github.com/arboeh/toABify/commits)
-[![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-yellow.svg)](https://github.com/arboeh/toABify/blob/main/LICENSE)
+[![Lizenz: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue.svg)](https://github.com/arboeh/toABify/blob/main/LICENSE)
 
 **Eine Home Assistant-Integration, die schöne Toast-Benachrichtigungen auf Ihrer Oberfläche anzeigt, basierend auf [Toastify-JS](https://apvarun.github.io/toastify-js/).**
 
@@ -279,6 +283,19 @@ der Engine als HTML eingefügt - die Integration escaped sie daher serverseitig:
 Beschriftungen erscheinen als reiner Text, HTML wird nicht interpretiert, und die
 Länge ist auf 200 Zeichen begrenzt. Eine Nicht-String-Beschriftung wird mit einem
 Validierungsfehler abgelehnt.
+
+## Lizenz
+
+[GNU Affero General Public License v3.0 only](LICENSE) (AGPL-3.0-only). Versionen bis 2.0.4 stehen unter der MIT-Lizenz.
+
+Name und Logo: Den Namen *toABify* oder das AB-Logo nicht für eigene Produkte oder Forks verwenden; Forks umbenennen. Die Nennung des Projekts, um die Herkunft des Codes zu zeigen, ist erlaubt.
+
+Fremder Code (HA-Toastify und Toastify-JS, beide MIT) ist in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) aufgelistet.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
+  <img alt="AB-Logo" src="images/logo-light.svg" height="64">
+</picture>
 
 ---
 

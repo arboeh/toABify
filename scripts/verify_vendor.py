@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2026 arboeh
 """Verify that vendored files in custom_components/toabify/dist/ are byte-identical
 to the baseline recorded at scripts/vendor_hashes.txt.
 

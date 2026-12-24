@@ -1,7 +1,8 @@
 {
   "name": "toabify",
   "version": "1.0.0",
-  "description": "**English | [Deutsch](README.de.md)**",
+  "description": "Test tooling (Vitest, Playwright) for the toABify Home Assistant toast notification integration",
+  "license": "AGPL-3.0-only",
   "type": "module",
   "scripts": {
     "test": "vitest run",

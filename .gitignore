@@ -9,6 +9,8 @@ env/
 .pytest_cache/
 .mypy_cache/
 .kilocode/
+.kilo/
+.promptpacker.yml
 .vscode/
 RELEASE_NOTES.md
 *.egg-info/

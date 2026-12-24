@@ -5,6 +5,27 @@ All notable changes to the toABify project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.5] - 2026-12-23
+
+### Summary
+
+License change: toABify is now licensed under AGPL-3.0-only. Versions up to
+2.0.4 stay MIT. The integration behavior is unchanged.
+
+### Changed
+
+- **License**: `LICENSE` is the AGPL-3.0 text. Own source files carry an SPDX
+  header (`AGPL-3.0-only`); the vendored Toastify-JS files are unchanged.
+- **`THIRD_PARTY_NOTICES.md`**: Added the MIT license text for the HA-Toastify
+  portions that toABify still contains.
+- **`package.json`**: `license` set to `AGPL-3.0-only`; description added.
+- **`README.md` / `README.de.md`**: Light and dark heading and logo, CI and HACS
+  badges, AGPL badge, new License section.
+- **CI / Release**: GitHub Actions are pinned to commit SHAs with least-privilege
+  `permissions`; tests run on Python 3.14.
+- **Release**: The release workflow runs lint, Python tests and JS tests before a
+  GitHub release is created.
+
 ## [2.0.4] - 2026-10-12
 
 ### Summary
