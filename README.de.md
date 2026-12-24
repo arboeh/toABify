@@ -3,9 +3,9 @@
   <img alt="toABify" src="https://raw.githubusercontent.com/arboeh/toABify/main/images/heading.svg" height="40">
 </picture>
 
-[English](README.md) | **Deutsch**
-
 ---
+
+[English](README.md) | **Deutsch**
 
 [![CI](https://github.com/arboeh/toABify/actions/workflows/ci.yml/badge.svg)](https://github.com/arboeh/toABify/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/arboeh/toABify/actions/workflows/dynamic/github-code-scanning/codeql/badge.svg)](https://github.com/arboeh/toABify/security/code-scanning)
