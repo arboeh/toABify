@@ -1,17 +1,17 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/heading-dark.svg">
-  <img alt="toABify" src="images/heading.svg" height="40">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arboeh/toABify/main/images/heading-dark.svg">
+  <img alt="toABify" src="https://raw.githubusercontent.com/arboeh/toABify/main/images/heading.svg" height="40">
 </picture>
 
-**English | [Deutsch](README.de.md)**
+**English** | [Deutsch](README.de.md)
 
-[![Home Assistant](https://img.shields.io/badge/Home%20Assistant-Integration-41BDF5?logo=home-assistant)](https://www.home-assistant.io/)
-[![release](https://img.shields.io/github/v/release/arboeh/toABify?display_name=tag)](https://github.com/arboeh/toABify/releases/latest)
-[![CI](https://github.com/arboeh/toABify/actions/workflows/ci.yml/badge.svg)](https://github.com/arboeh/toABify/actions)
+---
+
+[![CI](https://github.com/arboeh/toABify/actions/workflows/ci.yml/badge.svg)](https://github.com/arboeh/toABify/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/arboeh/toABify/actions/workflows/dynamic/github-code-scanning/codeql/badge.svg)](https://github.com/arboeh/toABify/security/code-scanning)
 [![HACS](https://github.com/arboeh/toABify/actions/workflows/hacs.yml/badge.svg)](https://github.com/arboeh/toABify/actions/workflows/hacs.yml)
-[![Security](https://img.shields.io/badge/Security-Policy-blue?logo=github)](https://github.com/arboeh/toABify/blob/main/SECURITY.md)
-[![last commit](https://img.shields.io/github/last-commit/arboeh/toABify)](https://github.com/arboeh/toABify/commits)
-[![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue.svg)](https://github.com/arboeh/toABify/blob/main/LICENSE)
+[![Release](https://img.shields.io/github/v/release/arboeh/toABify)](https://github.com/arboeh/toABify/releases)
+[![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue.svg)](LICENSE)
 
 **A Home Assistant integration that displays beautiful toast-style notifications on your interface, powered by [Toastify-JS](https://apvarun.github.io/toastify-js/).**
 
