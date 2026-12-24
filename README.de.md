@@ -1,17 +1,17 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/heading-dark.svg">
-  <img alt="toABify" src="images/heading.svg" height="40">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arboeh/toABify/main/images/heading-dark.svg">
+  <img alt="toABify" src="https://raw.githubusercontent.com/arboeh/toABify/main/images/heading.svg" height="40">
 </picture>
 
-**[English](README.md) | Deutsch**
+[English](README.md) | **Deutsch**
 
-[![Home Assistant](https://img.shields.io/badge/Home%20Assistant-Integration-41BDF5?logo=home-assistant)](https://www.home-assistant.io/)
-[![Release](https://img.shields.io/github/v/release/arboeh/toABify?display_name=tag&label=Release)](https://github.com/arboeh/toABify/releases/latest)
-[![CI](https://github.com/arboeh/toABify/actions/workflows/ci.yml/badge.svg)](https://github.com/arboeh/toABify/actions)
+---
+
+[![CI](https://github.com/arboeh/toABify/actions/workflows/ci.yml/badge.svg)](https://github.com/arboeh/toABify/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/arboeh/toABify/actions/workflows/dynamic/github-code-scanning/codeql/badge.svg)](https://github.com/arboeh/toABify/security/code-scanning)
 [![HACS](https://github.com/arboeh/toABify/actions/workflows/hacs.yml/badge.svg)](https://github.com/arboeh/toABify/actions/workflows/hacs.yml)
-[![Security](https://img.shields.io/badge/Security-Richtlinie-blue?logo=github)](https://github.com/arboeh/toABify/blob/main/SECURITY.md)
-[![letzter Commit](https://img.shields.io/github/last-commit/arboeh/toABify?label=letzter%20Commit)](https://github.com/arboeh/toABify/commits)
-[![Lizenz: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue.svg)](https://github.com/arboeh/toABify/blob/main/LICENSE)
+[![Release](https://img.shields.io/github/v/release/arboeh/toABify)](https://github.com/arboeh/toABify/releases)
+[![Lizenz: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue.svg)](LICENSE)
 
 **Eine Home Assistant-Integration, die schöne Toast-Benachrichtigungen auf Ihrer Oberfläche anzeigt, basierend auf [Toastify-JS](https://apvarun.github.io/toastify-js/).**
 
