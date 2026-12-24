@@ -1,13 +1,17 @@
-<img src="images/heading.svg" alt="huABus" height="40"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/heading-dark.svg">
+  <img alt="toABify" src="images/heading.svg" height="40">
+</picture>
 
 **English | [Deutsch](README.de.md)**
 
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-Integration-41BDF5?logo=home-assistant)](https://www.home-assistant.io/)
 [![release](https://img.shields.io/github/v/release/arboeh/toABify?display_name=tag)](https://github.com/arboeh/toABify/releases/latest)
 [![CI](https://github.com/arboeh/toABify/actions/workflows/ci.yml/badge.svg)](https://github.com/arboeh/toABify/actions)
+[![HACS](https://github.com/arboeh/toABify/actions/workflows/hacs.yml/badge.svg)](https://github.com/arboeh/toABify/actions/workflows/hacs.yml)
 [![Security](https://img.shields.io/badge/Security-Policy-blue?logo=github)](https://github.com/arboeh/toABify/blob/main/SECURITY.md)
 [![last commit](https://img.shields.io/github/last-commit/arboeh/toABify)](https://github.com/arboeh/toABify/commits)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/arboeh/toABify/blob/main/LICENSE)
+[![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue.svg)](https://github.com/arboeh/toABify/blob/main/LICENSE)
 
 **A Home Assistant integration that displays beautiful toast-style notifications on your interface, powered by [Toastify-JS](https://apvarun.github.io/toastify-js/).**
 
@@ -277,6 +281,19 @@ data:
 so the integration escapes it server-side: labels appear as plain text, HTML is
 not interpreted, and the label is limited to 200 characters. A non-string label
 is rejected with a validation error.
+
+## License
+
+[GNU Affero General Public License v3.0 only](LICENSE) (AGPL-3.0-only). Versions up to 2.0.4 are MIT licensed.
+
+Name and logo: do not use the name *toABify* or the AB logo for your own products or forks; rename forks. Naming the project to show where the code comes from is allowed.
+
+Third-party code (HA-Toastify and Toastify-JS, both MIT) is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
+  <img alt="AB logo" src="images/logo-light.svg" height="64">
+</picture>
 
 ---
 

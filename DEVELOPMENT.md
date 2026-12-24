@@ -48,7 +48,8 @@ toABify/
 ├── vitest.config.ts         # Vitest-Konfiguration (happy-dom-Umgebung)
 ├── requirements_dev.txt     # Entwicklungsabhängigkeiten
 ├── requirements_test.txt    # Test-Abhängigkeiten (pytest, HA-Test-Fixtures)
-├── THIRD_PARTY_NOTICES.md   # Toastify-JS v1.12.0 Lizenzierung
+├── LICENSE                  # AGPL-3.0-only
+├── THIRD_PARTY_NOTICES.md   # Drittanbieter-Lizenzen (HA-Toastify, Toastify-JS v1.12.0)
 └── README.md                # Dokumentation für Endanwender
 
 > **Hinweis**: HACS installiert nur `custom_components/toabify/`. Entwicklungsdateien
@@ -171,17 +172,17 @@ pip install -r requirements_test.txt
 > **Windows:** `pytest` läuft unter Windows **nicht** — `homeassistant.runner`
 > importiert `fcntl`, das nur unter Python auf Linux existiert; der
 > Plugin-Import bricht ab. Lokale Ausführung daher in **WSL2 (Ubuntu)** mit
-> Python 3.12 und dem gepinnten `pytest-homeassistant-custom-component` aus
+> Python 3.14 und dem gepinnten `pytest-homeassistant-custom-component` aus
 > `requirements_test.txt`:
 >
 > ```bash
-> python3.12 -m venv --without-pip ~/venv-t312
-> curl -sS https://bootstrap.pypa.io/get-pip.py | ~/venv-t312/bin/python
-> . ~/venv-t312/bin/activate && pip install --index-url https://pypi.org/simple -r requirements_test.txt
+> python3.14 -m venv --without-pip ~/venv-t314
+> curl -sS https://bootstrap.pypa.io/get-pip.py | ~/venv-t314/bin/python
+> . ~/venv-t314/bin/activate && pip install --index-url https://pypi.org/simple -r requirements_test.txt
 > pytest -v
 > ```
 >
-> `python3.12-venv`/`ensurepip` fehlt in manchen WSL-Images (daher
+> `python3.14-venv`/`ensurepip` fehlt in manchen WSL-Images (daher
 > `--without-pip` + `get-pip.py`, kein Root nötig); der Standard-Index mancher
 > Distributionen ist veraltet, deshalb der explizite pypi.org-Index.
 
@@ -254,7 +255,7 @@ Das Verzeichnis `custom_components/toabify/dist/` enthält drei Dateien:
 |---|---|---|
 | `toastify.js` | Toastify-JS v1.12.0 | MIT |
 | `toastify.css` | Toastify-JS v1.12.0 | MIT |
-| `toast_engine.js` | toABify (lokal) | MIT (Projeklizenz) |
+| `toast_engine.js` | toABify (lokal) | AGPL-3.0-only (Projektlizenz) |
 
 **Diese Dateien dürfen nicht bearbeitet, formatiert oder mit Hooks verarbeitet werden.** Sie müssen
 byte-gleich zum upstream Toastify-JS-Release oder zur lokalen Engine-Implementierung bleiben.
@@ -420,6 +421,7 @@ Nach dem Deployen von Änderungen im Browser verifizieren:
 3. `python scripts/check_version.py` ausführen, um Konsistenz zu validieren.
 4. Auf einen Feature-Branch committen und pushen.
 5. Stellen Sie sicher, dass CI besteht (Linting, Tests, HACS, Hassfest).
+   Der Release-Workflow prüft vor dem Release zusätzlich Lint, Python-Tests und JS-Tests.
 6. Lokal in `main` zusammenführen **ohne** Pull Request:
    ```bash
    git checkout main
@@ -438,7 +440,7 @@ Nach dem Deployen von Änderungen im Browser verifizieren:
 |---|---|---|---|
 | CI | `.github/workflows/ci.yml` | `push`, `pull_request` | Linting + Tests (Python, JS, E2E) + Hassfest + Vendor-Check |
 | HACS | `.github/workflows/hacs.yml` | `push` | Validierung der HACS-Repositorystruktur |
-| Release | `.github/workflows/release.yml` | `push: tags` | GitHub-Release aus Tag erstellen |
+| Release | `.github/workflows/release.yml` | `push: tags` | GitHub-Release aus Tag erstellen, nach `lint`, `test` und `js_tests` |
 
 Jobs in `ci.yml` (unabhängig voneinander):
 
