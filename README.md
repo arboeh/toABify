@@ -3,15 +3,13 @@
   <img alt="toABify" src="https://raw.githubusercontent.com/arboeh/toABify/main/images/heading.svg" height="40">
 </picture>
 
----
-
-**English** | [Deutsch](README.de.md)
-
 [![CI](https://github.com/arboeh/toABify/actions/workflows/ci.yml/badge.svg)](https://github.com/arboeh/toABify/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/arboeh/toABify/actions/workflows/dynamic/github-code-scanning/codeql/badge.svg)](https://github.com/arboeh/toABify/security/code-scanning)
 [![HACS](https://github.com/arboeh/toABify/actions/workflows/hacs.yml/badge.svg)](https://github.com/arboeh/toABify/actions/workflows/hacs.yml)
 [![Release](https://img.shields.io/github/v/release/arboeh/toABify)](https://github.com/arboeh/toABify/releases)
 [![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue.svg)](LICENSE)
+
+**English** | [Deutsch](README.de.md)
 
 **A Home Assistant integration that displays beautiful toast-style notifications on your interface, powered by [Toastify-JS](https://apvarun.github.io/toastify-js/).**
 
